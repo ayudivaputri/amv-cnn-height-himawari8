@@ -1,0 +1,23 @@
+# Main environment ("ml"): tracking, height models, validation
+name: amv-cnn
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - xarray
+  - netcdf4
+  - matplotlib
+  - opencv
+  - lightgbm
+  - pytorch
+  - pyhdf
+  - satpy
+  - pyresample
+  - pyorbital
+  - cdsapi
+# PREPBUFR reading (01_extract_prepbufr*.py) uses a separate environment with py-ncepbufr:
+#   conda create -n bufr -c conda-forge python=3.10 py-ncepbufr numpy pandas
